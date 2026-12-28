@@ -6,7 +6,7 @@ const darkCodeTheme = require('prism-react-renderer/themes/dracula');
 module.exports = {
   title: "SheetAble",
   tagline: "Self-hosted sheet organizing software",
-  url: "https://sheetable.net",
+  url: "https://old.sheetable.net",
   baseUrl: "/",
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
